@@ -1,5 +1,9 @@
 # Secure your Repository&#39;s Supply Chain
 
+`github-skills` · `dependabot` · `supply-chain-security`
+
+> Relaciona el inventario de dependencias con los avisos y las propuestas de actualización del proyecto.
+
 <img src="https://octodex.github.com/images/Professortocat_v2.png" align="right" height="200px" />
 
 Hey JosueRBorja!
